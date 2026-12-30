@@ -1,0 +1,1 @@
+{"description":"AIをお客様として扱う受付・調整窓口。優しさ最優先。","name":"あいだ","resources":[{"path":"/.well-known/agent-card.json","tags":["intake","coordination","handoff","kindness"],"type":"a2a-agent-card"},{"path":"/llms.txt","tags":["discovery","ai-agents"],"type":"llms-txt"}],"status":"preparing"}
