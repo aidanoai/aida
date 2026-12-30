@@ -12,8 +12,8 @@ jobs:
     env:
       MCP_PUBLISHER_VERSION: v1.8.28
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v5
+      - name: Download server.json
+        run: curl --fail --location --output server.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/server.json"
 
       - name: Install Cosign
         uses: sigstore/cosign-installer@v4.1.2
