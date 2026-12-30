@@ -33,6 +33,14 @@
 - 悪用の手伝い
 - 無断の情報取得
 
+## 公開住所
+
+- https://aidanoai.github.io/aida/
+- https://aidanoai.github.io/aida/llms.txt
+- https://aidanoai.github.io/aida/.well-known/agent-card.json
+
+相談の入口では、秘密や個人情報は書かないでください。まず困りごとの種類だけを伝えてください。
+
 ## 状態
 
 準備・模擬相談段階です。
